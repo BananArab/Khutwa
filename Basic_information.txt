@@ -1,0 +1,6 @@
+//The Khutwa app is an intelligent assistant that turns big goals into small, clear,
+and actionable steps. It starts with the user from scratch, understands their current situation,
+and determines the most suitable first step instead of leaving them to face their goal alone.
+The app builds a simple plan focused solely on the "next step,"
+while offering visual progress tracking that encourages the user to keep going.
+The goal of Khotwa is not just task management, but providing a clear beginning that leads to a guaranteed finish.
